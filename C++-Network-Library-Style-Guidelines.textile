@@ -1,12 +1,14 @@
-I'm starting this in response to a "question raised on the mailing list":http://sourceforge.net/mailarchive/forum.php?thread_name=7E28EE06454EE9459D966674EAC74D3C8EF7A1%40ex2k.bankofamerica.com&forum_name=cpp-netlib-devel .
+I'm starting this in response to a "question raised on the mailing list":http://sourceforge.net/mailarchive/forum.php?thread_name=7E28EE06454EE9459D966674EAC74D3C8EF7A1%40ex2k.bankofamerica.com&forum_name=cpp-netlib-devel.
 
-Now, style guidelines sound like a great idea, but in practice this is going to be impossible to enforce.  For one thing, any guidelines are going to be pretty much arbitrary and not easy to defend if anyone breaks them, and the project admins will probably feel it's not a valuable use of their time.  But, style consistency is going to be vital as this project grows.
+Now, style guidelines sound like a great idea, but in practice this is going to be impossible to enforce.  For one thing, any guidelines are going to be pretty much arbitrary and not easy to defend if anyone breaks them, and the project admins will probably feel it's not a valuable use of their time.  But, consistency of style is going to be vital as this project grows.
 
-So, beyond "boost's own requirements":http://www.boost.org/development/requirements.html , it's perhaps a good idea to define what's acceptable and not acceptable within our own project.
+So, beyond "boost's own requirements":http://www.boost.org/development/requirements.html, it's perhaps a good idea to define what's acceptable and not acceptable within our own project.
 
 I can start with some observations I've made about the organisation of the directory and namespace structures:
 
 h2. Directory and Namespace Structure Guidelines
 # protocol specific stuff belongs in the namespace (e.g. HTTP) @boost::network::http@ and the directory @boost/network/protocol/http/@.
-# URI specific stuff belongs in (e.g. HTTP) @boost::network::http@ and directory @boost/network/uri/http@
-## Each URI protocol requires the files @uri.hpp@ and @uri_concepts.hpp@
+# URI specific stuff belongs in (e.g. HTTP) @boost::network::http@ and directory @boost/network/uri/http@.
+# Implementation specific headers belong in @boost::network::http::detail@  @boost/network/uri/http/detail@.
+# Each URI protocol requires the files @uri.hpp@ and @uri_concepts.hpp@,
+# Anything that extends the Message concept needs to define a file @message_concepts.hpp@.
