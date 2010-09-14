@@ -2,6 +2,6 @@ Below is a table of what platforms each active developer and tester has access t
 
 | | glynos | mikhailberis | VeXocide |
 |_. Ubuntu Linux / GCC 4.3 |=. X | | |
-|_. Ubuntu Linux / GCC 4.4 |=. X | |=. X |
+|_. Ubuntu Linux / GCC 4.4 |=. X |=.X |=. X |
 |_. Windows MSVC 9.0 | | | |
 |_. OS X | | | |
