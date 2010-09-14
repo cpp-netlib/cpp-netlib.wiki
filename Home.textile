@@ -11,6 +11,12 @@ The library uses a tag-based dispatch approach to modifying the behavior of the 
 
 There is a page on [[tags]] that defines the various tags supported to enable/disable features on the various supported types and functionality.
 
+h2. We Are Looking For
+
+* Testers
+* Library developers for new protocols and sub-libraries
+* Application developers willing to use cpp-netlib
+
 h2. Developer References
 
 * "Style guidelines":c-network-library-style-guidelines
