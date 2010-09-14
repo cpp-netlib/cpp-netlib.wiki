@@ -1,3 +1,12 @@
-This is a forked repository. Have a look at
-        "mikhailberis's cpp-netlib wiki":/mikhailberis/cpp-netlib
-        for more information.
+Please watch this space for information on the project.
+
+In the meantime, the project is currently being developed to release version 0.5 which will feature:
+* An embeddable HTTP 1.1 server
+* An HTTP 1.1 client upgraded to support HTTPS
+* An updated URI parser implementation
+* An asynchronous HTTP 1.1 client
+* An HTTP 1.1 client that supports streaming function handlers
+
+The library uses a tag-based dispatch approach to modifying the behavior of the template implementations. Please watch out for the presentation and paper on how to develop libraries that use tag-based dispatching for defining functionality and behavior groups in generic programs in this space.
+
+There is a page on [[Tags]] that defines the various tags supported to enable/disable features on the various supported types and functionality.
