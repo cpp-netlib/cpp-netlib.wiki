@@ -4,4 +4,4 @@ Below is a table of what platforms each active developer and tester has access t
 |_. Ubuntu Linux / GCC 4.3 |=. X | | | | | |
 |_. Ubuntu Linux / GCC 4.4 |=. X |=.X |=. X | | | |
 |_. Windows MSVC 9.0 | | | | |=. X |=. X |
-|_. OS X | | | |=. X | | |
+|_. OS X (gcc 4.2) | | | |=. X | | |
