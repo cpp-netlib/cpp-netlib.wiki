@@ -17,7 +17,7 @@ h2. We Are Looking For
 * Library developers for new protocols and sub-libraries
 * Application developers willing to use cpp-netlib
 
-h2. To do
+h2. Projects
 
 If you're interested in contributing, here is a list of some open tasks:
 
