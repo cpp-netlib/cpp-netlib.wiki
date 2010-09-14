@@ -1,6 +1,6 @@
 Below is a table of what platforms each active developer and tester has access to.  The purpose of this is to be able to know on which platforms and compilers we can test.
 
-| | "glynos":http://glynos.github.com | mikhailberis | VeXocide |
+| | "glynos | mikhailberis | VeXocide |
 |_. Ubuntu Linux / GCC 4.3 |=. X | | |
 |_. Ubuntu Linux / GCC 4.4 |=. X | | |
 |_. Windows MSVC 9.0 | | | |
