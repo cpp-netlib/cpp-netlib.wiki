@@ -40,7 +40,7 @@ Developer References
   * `Testing platforms`_
   * `Git fork policy`_
 
-.. _`Style guidelines`: c-network-library-style-guidelines
-.. _`Testing platforms`: developers-vs-testing-platforms
-.. _`Git fork policy`: git-fork-policy
+.. _`Style guidelines`: http://github.com/cpp-netlib/cpp-netlib/wiki/C++-Network-Library-Style-Guidelines
+.. _`Testing platforms`: http://github.com/cpp-netlib/cpp-netlib/wiki/Developers-vs-Testing-Platforms
+.. _`Git fork policy`: http://github.com/cpp-netlib/cpp-netlib/wiki/Git-Fork-Policy
 
