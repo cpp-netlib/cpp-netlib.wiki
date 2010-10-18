@@ -13,14 +13,14 @@ cpp-netlib uses a tag-based dispatch approach to modify the behavior of differen
 There is a page on [[tags]] that defines the various tags supported to enable/disable features on the various supported types and functionality.
 
 We Are Looking For
-================
+==================
 
-* Testers
-* Library developers for new protocols and sub-libraries
-* Application developers willing to use cpp-netlib
+  * Testers
+  * Library developers for new protocols and sub-libraries
+  * Application developers willing to use cpp-netlib
 
 Projects
-=======
+========
 
 If you're interested in contributing, here is a list of some open tasks:
 
@@ -34,8 +34,13 @@ If you want to contribute anything else, please feel free to drop us a line on o
 .. _`mailing list`: https://lists.sourceforge.net/lists/listinfo/cpp-netlib-devel
 
 Developer References
-==================
+====================
 
-* "Style guidelines":c-network-library-style-guidelines
-* "Testing platforms":developers-vs-testing-platforms
-* "Git fork policy":git-fork-policy
+  * `Style guidelines`_
+  * `Testing platforms`_
+  * `Git fork policy`_
+
+.. _`Style guidelines`: c-network-library-style-guidelines
+.. _`Testing platforms`: developers-vs-testing-platforms
+.. _`Git fork policy`: git-fork-policy
+
