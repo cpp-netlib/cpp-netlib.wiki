@@ -26,5 +26,7 @@ List of examples
  5. [[Simple URI parser]]
  6. [[Simple URI builder]]
  7. [[Asynchronous HTTP]]
+ 8. [[Simple SMTP client]]
+ 9. [[Simple XMPP client]]
 
 ...
