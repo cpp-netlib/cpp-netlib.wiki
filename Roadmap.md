@@ -35,6 +35,7 @@ List of features to support:
 Target release date: May 8, 2011
 Bugs to fix:
 
+* [Make the Status Line and Headers come in a single write](https://github.com/cpp-netlib/cpp-netlib/issues/40) **DONE**
 * [0.9 async_server run stop listen synchronization issue](https://github.com/cpp-netlib/cpp-netlib/issues/36)
 * [Support HTTP Request Pipelining on the Server Side](https://github.com/cpp-netlib/cpp-netlib/issues/29)
 * [Support Stream-based body in Client Request](https://github.com/cpp-netlib/cpp-netlib/issues/27)
