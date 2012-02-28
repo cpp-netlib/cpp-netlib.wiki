@@ -1,20 +1,13 @@
-For this project, we'll use a model similar to that for the Linux kernel.  The main "bleeding edge" repository will be mikhailberis, who will take care of the co-ordination before the release manager (in the cpp-netlib repository) in turns pulls changes from here.
+For this project, we'll use a model similar to that for the Linux kernel.  The main "bleeding edge" repository will be cpp-netlib, where the administrators will take care of the co-ordination before the release manager (in the cpp-netlib repository) in turns pulls changes from here.
 
-cpp-netlib will then be the "canonical release".  Active development takes place on mikhailberis and official submissions go through here.
+cpp-netlib will then be the "canonical release".  Active development takes place on cpp-netlib and official submissions go through here.
 
-Initially:
+A diagram might be useful:
 
-
-
-*  mikhailberis ==> cpp-netlib
-** <====> glynos
-** <====> vexocide
-** <====> ...
-
-Eventually we can do something like this:
 
 * cpp-netlib
 ** <====> glynos (documentation, stable)
 ** <====> mikhailberis (bleeding edge)
+** <====> deanberris (bleeding edge)
 *** ==> vexocide
-*** ==> ...
+*** ==> ... other non-administrators
