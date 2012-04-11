@@ -1,23 +1,26 @@
 The C++ Network Library
 =======================
 
-Please watch this space for information on the project.
+On Focus
+````````
 
-In the meantime, the current release (0.9.0) features:
-  * An embeddable HTTP 1.1 server
-  * An HTTP 1.1 client upgraded to support HTTPS
-  * An updated URI parser implementation
-  * An asynchronous HTTP 1.1 client
-  * An HTTP 1.1 active client that has a lifetime thread and uses Boost.Asio's asynchronous IO functionality in the background, depends on Boost.Thread's future to be backward compatible with pre-0.7 clients
-  * A configurable macro BOOST_NETWORK_ENABLE_HTTPS which turns on support for HTTPS and introduces the requirement to OpenSSL -- by default the library doesn't support SSL connections.
-  * A configurable macro BOOST_NETWORK_NO_LIB which allows users to use the library in header-only mode again.
+* We will develop cpp-netlib to become a standalone project and community. This means we will not aim for Boost review and/or acceptance but will evaluate regularly in the future whether it would be something we might be ready to do.
+* We will develop our own community and guidelines for growing the library and the number of contributors to the project. We will still welcome input from members of the Boost community and will continue to engage them since we still depend on some Boost libraries. We will however foster our users and developers community independently of Boost's practices and guidelines.
+* We will make cpp-netlib useful to more people. This involves writing more libraries that will be useful to more people as far as network programming in modern C++ is concerned.
 
-cpp-netlib uses a tag-based dispatch approach to modify the behavior of different template implementations.  For more information, you can get the paper_ and watch the presentation_ for more information on how the tag-based dispatch approach works.
+On Direction
+````````````
 
-.. _paper: https://github.com/downloads/mikhailberis/cpp-netlib-boostcon-paper/cpp-netlib.pdf
-.. _presentation: http://blip.tv/file/4245935
+* We will use C++11 features immediately. Gearing up for the development of v1.0, we will accept contributions and will be writing code that compiles in C++11 compliance mode across the major compilers that do support C++11 currently (MSVC 2010/2011, GCC 4.6+, Clang 3.1(svn)+).
+* We will encourage backport efforts to C++03. Once stable releases have been tagged, a branch for C++03 back-porting will be started.
+* We will encourage a decentralized development and contribution effort. Each of the maintainers will have areas of responsibility and ownership of certain parts of the library. As we grow the library going forward we will encourage the promotion of active contributors to become sub-maintainers of the specific areas of responsibilities.
 
-There is a page on [[tags]] that defines the various tags supported to enable/disable features on the various supported types and functionality.
+The project's new mission is:
+
+*To develop modern C++ libraries for easier network programming.*
+
+The library will no longer be header-only and will not support a header-only development model.
+
 
 **We Are Looking For**
 
@@ -27,12 +30,9 @@ There is a page on [[tags]] that defines the various tags supported to enable/di
 
 **Projects**
 
-If you're interested in contributing, here is a list of some open tasks:
+If you're interested in contributing, take at look at our `issue tracker`_.
 
-  * MIME parser
-  * HTTP form encoding / decoding
-  * URI query string encoding / decoding
-  * URI pattern-based dispatch
+.. _`issue tracker`: http://github.com/cpp-netlib/cpp-netlib/issues/
 
 If you want to contribute anything else, please feel free to drop us a line on our `mailing list`_.
 
