@@ -24,9 +24,9 @@ The library will no longer be header-only and will not support a header-only dev
 
 **We Are Looking For**
 
-  * Testers
-  * Library developers for new protocols and sub-libraries
-  * Application developers willing to use cpp-netlib
+* Testers
+* Library developers for new protocols and sub-libraries
+* Application developers willing to use cpp-netlib
 
 **Projects**
 
@@ -40,10 +40,10 @@ If you want to contribute anything else, please feel free to drop us a line on o
 
 **Developer References**
 
-  * `Style guidelines`_
-  * `Testing platforms`_
-  * `Git fork policy`_
-  * `Project examples`_
+* `Style guidelines`_
+* `Testing platforms`_
+* `Git fork policy`_
+* `Project examples`_
 
 .. _`Style guidelines`: http://github.com/cpp-netlib/cpp-netlib/wiki/C++-Network-Library-Style-Guidelines
 .. _`Testing platforms`: http://github.com/cpp-netlib/cpp-netlib/wiki/Developers-vs-Testing-Platforms
