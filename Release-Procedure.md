@@ -14,7 +14,7 @@ $bash> git push origin --tags
 
 ### Update the documentation
 
-Particularly the `whats_new.rst` file, and the version numbers in `index.rst` and `conf.py` and any check that any new features have been added to the docs.
+Particularly the `whats_new.rst` file, and the version numbers in `index.rst` and `conf.py` and check that any new features have been added to the docs.
 
 ### Build the documentation.
 
