@@ -6,9 +6,11 @@ Build cpp-netlib from scratch and run the tests locally.  Secondly, refer to the
 
 ### Tag the commit
 
+```
 $bash> cd $CPP_NETLIB_ROOT
 $bash> git tag -a 0.9.4 -m "Version 0.9.4"
 $bash> git push origin --tags
+```
 
 ### Update the documentation
 
