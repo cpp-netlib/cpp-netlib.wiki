@@ -4,6 +4,12 @@ When committing to a release we want to do the following:
 
 Build cpp-netlib from scratch and run the tests locally.  Secondly, refer to the CI server (http://173.255.250.89:8080/) to confirm that cpp-netlib builds and the test run succeeds on any other platforms we want to support.
 
+### Tag the commit
+
+$bash> cd $CPP_NETLIB_ROOT
+$bash> git tag -a 0.9.4 -m "Version 0.9.4"
+$bash> git push origin --tags
+
 ### Update the documentation
 
 Particularly the `whats_new.rst` file, and the version numbers in `index.rst` and `conf.py` and any check that any new features have been added to the docs.
