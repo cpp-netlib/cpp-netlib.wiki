@@ -4,12 +4,12 @@ Now, style guidelines sound like a great idea, but in practice this is going to 
 
 So, beyond "boost's own requirements":http://www.boost.org/development/requirements.html, it's perhaps a good idea to define what's acceptable and not acceptable within our own project.
 
+We follow "Google's style guidelines":http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml.
+
 I can start with some observations I've made about the organisation of the directory and namespace structures:
 
 h2. Directory and Namespace Structure Guidelines
-# protocol specific stuff belongs in the namespace (e.g. HTTP) @network::http@ and the directory @include/network/protocol/http/@.
-# URI specific stuff belongs in (e.g. HTTP) @network::http@ and directory @include/network/uri/http@.
-# Implementation specific headers belong in @network::http::detail@  @include/network/uri/http/detail@.
-# Each URI protocol requires the files @uri.hpp@ and @uri_concepts.hpp@,
-# Anything that extends the Message concept needs to define a file @message_concepts.hpp@.
+# protocol specific stuff belongs in the namespace (e.g. HTTP) @network::http@ and the directory @network/http/@.
+# URI specific stuff belongs in the uri submodule @network@ namespace and directory @network/uri/@.
+# Implementation specific headers belong in @network::*::detail@  @network/*/detail@.
 # Implementations are put in @.ipp@ files that live alongside the @.hpp@ files. The @.ipp@ file is included by a @.cpp@ file in @libs/network/src/@ which is then compiled.
