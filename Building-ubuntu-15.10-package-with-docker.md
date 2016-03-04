@@ -22,6 +22,10 @@ RUN make install DESTDIR=/build/install
 RUN fpm -s dir -t deb -n libcppnetlib-dev -v 0.12.0 -C "/build/install" \
     -p libcppnetlib-dev_VERSION_ARCH.deb \
     -d "libboost-all-dev" \
+    --exclude usr/lib/libgmock* \
+    --exclude usr/lib/libgtest* \
+    --exclude usr/include/gmock* \
+    --exclude usr/include/gtest* \
     usr
 
 ```
